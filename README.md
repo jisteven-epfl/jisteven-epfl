@@ -1,4 +1,4 @@
-English | [Chinese](https://github.com/jisteven-epfl/jisteven-epfl/blob/main/README_zh.md) (Not updated yet)
+> English | [Chinese](https://github.com/jisteven-epfl/jisteven-epfl/blob/main/README_zh.md) (Not updated yet)
 # 💠 About Me
 Hello! I’m Steven Ji, a 2nd Year Computer Science Undergraduate at EPFL. 
 
@@ -13,6 +13,8 @@ Driven by a passion for **System Robustness & Scalability**, I aim to build resi
 - Java's **Robustness**,
 - Cloud **Scalability**,
 - and AI's **Intelligence**.
+
+Moreover, I have a strong inclination and security awareness for writing critical code by hand, as well as the proficiency to leverage AI tools for efficiently offloading boilerplate and routine tasks.
 
 ### Projects:
 - [Swiss Public Transport Router](https://github.com/jisteven-epfl/rechor-showcase) - Java 21, CSA (Connection Scan Algorithm) and Pareto, Java FX
