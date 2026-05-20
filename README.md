@@ -14,7 +14,7 @@ Driven by a passion for **System Robustness & Scalability**, I aim to build resi
 - Cloud **Scalability**,
 - and AI's **Intelligence**.
 
-Moreover, I have a strong inclination and security awareness for writing critical code by hand, as well as the proficiency to leverage AI tools for efficiently offloading boilerplate and routine tasks.
+Regarding my coding approach: I have a strong inclination and security awareness for writing critical code by hand, as well as the proficiency to leverage AI tools for efficiently offloading boilerplate and routine tasks.
 
 ### Projects:
 - [Swiss Public Transport Router](https://github.com/jisteven-epfl/rechor-showcase) - Java 21, CSA (Connection Scan Algorithm) and Pareto, Java FX
