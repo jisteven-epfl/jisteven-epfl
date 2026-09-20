@@ -1,6 +1,6 @@
 > English | [Chinese](https://github.com/jisteven-epfl/jisteven-epfl/blob/main/README_zh.md) (Not updated yet)
 # 💠 About Me
-Hello! I’m Steven Ji, a 2nd Year Computer Science Undergraduate at EPFL. 
+Hello! I’m Steven Ji, a 3rd Year Computer Science Undergraduate at EPFL. 
 
 [![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=flat&labelColor=0A66C2)](https://www.linkedin.com/in/steven-ji-26a875241/)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:steven.ji@epfl.com) 
