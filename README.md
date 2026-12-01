@@ -1,6 +1,6 @@
 English | [Chinese](https://github.com/jisteven-epfl/jisteven-epfl/blob/main/README_zh.md)
 
-> Note: Some information are outdated, update is in progress…
+> Note: This profile is pretty outdated, will update soon…
 # 💠 About Me
 Hello! I’m Steven Ji, a 3rd Year Computer Science Undergraduate at EPFL. 
 
