@@ -1,16 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/night.png">
-  <img src="assets/day.png" width="100%" alt="A winding river of mist above the clouds">
+  <img src="assets/day.png" width="100%" alt="Steven Ji · Computer Science at EPFL">
 </picture>
 
-English · [简体中文](https://github.com/jisteven-epfl/jisteven-epfl/blob/main/README_zh.md)
-
-<h2>Hi, I’m Steven.</h2>
-<p>I study computer science at EPFL. I like exploring ideas by building them.</p>
-<p>I’m especially interested in what people can learn through play, and I’m experimenting with AI to turn more ideas into working prototypes.</p>
-<p><a href="https://www.linkedin.com/in/steven-ji-26a875241/">LinkedIn</a> · <a href="mailto:steven.ji@epfl.com">Email</a></p>
+<p><a href="https://www.linkedin.com/in/steven-ji-26a875241/">LinkedIn</a> · <a href="mailto:steven.ji@epfl.com">Email</a> · <a href="https://github.com/jisteven-epfl/jisteven-epfl/blob/main/README_zh.md">简体中文</a></p>
 
 <h3>Selected projects</h3>
-<a href="https://github.com/DidYouStudy/App"><img width="100%" src="assets/study.png" alt="DidYouStudy — Android study timer and group sessions on campus. View on GitHub."></a>
+<p><a href="https://github.com/DidYouStudy/App"><img width="49%" src="assets/study.png" alt="DidYouStudy — Plan your studies, track progress, and join study groups on campus. View on GitHub."></a> <a href="https://github.com/jisteven-epfl/rechor-showcase"><img width="49%" src="assets/rail.png" alt="ReCHor — Find and compare public transport routes across Switzerland. View showcase."></a></p>
 
-<a href="https://github.com/jisteven-epfl/rechor-showcase"><img width="100%" src="assets/rail.png" alt="ReCHor — compare Swiss public transport journeys and transfers. View showcase."></a>
+<p><a href="https://github.com/jisteven-epfl/boids-showcase"><strong>Boids ↗</strong></a> · A flock responds to a predator, one bird at a time.<br>
+<a href="https://github.com/jisteven-epfl/tarot-showcase"><strong>French Tarot ↗</strong></a> · An online card game for three to five players.</p>
